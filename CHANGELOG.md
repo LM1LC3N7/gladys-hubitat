@@ -14,6 +14,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-08
+
 ## [0.1.5] - 2026-12-03
 
 ### Security
@@ -83,7 +85,8 @@ the notes of the version's GitHub Release.
 - Transport badges (hub unreachable, device offline, live events lost), a
   "Test the connection" button, English and French texts.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-hubitat/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-hubitat/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/LM1LC3N7/gladys-hubitat/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-hubitat/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-hubitat/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-hubitat/compare/v0.1.2...v0.1.3
