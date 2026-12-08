@@ -57,6 +57,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; header logo of https://hubitat.com/ (https://hubitat.com/_next/static/media/hubitat.9598e954.svg, copied as is to assets/logo.svg); press page (https://hubitat.com/press) has no kit and the terms of service (https://hubitat.com/terms-of-service) say nothing against logos; holder read in the terms: Hubitat, Inc., a Delaware corporation.
+
 - **Reference reused: jason0x43/hacs-hubitat** (MIT, maintained, the Home
   Assistant integration of the Maker API). Python, so its logic is ported to
   JavaScript (Maker API paths, answer shapes, capability, attribute, command

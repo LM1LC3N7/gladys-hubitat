@@ -96,6 +96,6 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); ported logic under MIT, see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Hubitat and Hubitat
-Elevation are trademarks of Hubitat, Inc.; this project is not affiliated with
-Hubitat.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Hubitat and Hubitat Elevation and their logo are trademarks of Hubitat, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hubitat, Inc.

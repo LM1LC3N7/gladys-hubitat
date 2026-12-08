@@ -185,5 +185,6 @@ The logs of the integration (Gladys, integration page) give the details.
 Everything stays on your local network: the integration only talks to your
 hub, over the Maker API and its event socket. The access token is kept by
 Gladys in its database, never shown again, and sent only to your hub; it is
-never written to the logs. Hubitat and Hubitat Elevation are trademarks of
-Hubitat, Inc.; this integration is not affiliated with Hubitat.
+never written to the logs.
+
+Hubitat and Hubitat Elevation and their logo are trademarks of Hubitat, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hubitat, Inc.

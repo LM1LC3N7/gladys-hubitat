@@ -205,5 +205,6 @@ Les logs de l'intégration (Gladys, page de l'intégration) donnent les détails
 Tout reste sur votre réseau local : l'intégration ne parle qu'à votre hub, par
 la Maker API et son socket d'événements. Le jeton d'accès est gardé par Gladys
 dans sa base, jamais réaffiché, et envoyé seulement à votre hub ; il n'est
-jamais écrit dans les logs. Hubitat et Hubitat Elevation sont des marques de
-Hubitat, Inc. ; cette intégration est sans lien avec Hubitat.
+jamais écrit dans les logs.
+
+Hubitat et Hubitat Elevation et leur logo sont des marques de Hubitat, Inc. Cette intégration est non officielle, sans lien avec Hubitat, Inc. ni approuvée par Hubitat, Inc.
